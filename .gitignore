@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Django
+*.sqlite3
+db.sqlite3
+/media/
+/staticfiles/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# pytest cache
+.pytest_cache/
+
+# coverage
+.coverage
+htmlcov/

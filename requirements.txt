@@ -1,0 +1,6 @@
+asgiref==3.11.1
+Django==4.2.29
+djangorestframework==3.17.1
+sqlparse==0.5.5
+pytest==8.3.2
+pytest-django==4.8.0
